@@ -1,0 +1,16 @@
+spring:
+  application:
+    name= SpringEcom
+  datasource:
+      url: jdbc:postgresql://localhost:5433/Simmu
+      username: postgres
+      password: mukkulovesonali
+      driver-class-name: org.postgresql.Driver
+      hikari:
+        auto-commit: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
